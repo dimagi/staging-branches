@@ -24,5 +24,5 @@ branches:  # list of branches to merge into final branch
   - mk/claude/ci/1058-nm-payment-unit-pay-columns # MK Nov 23
   - hy/schedule-sol # HY Nov 24
   - cs/CCCT-3079-hq-select-errors # Charl Nov 30
-  #- fix/duplicate-leaf-node # Charl Nov 26
+  - fix/staging-duplicate-leaf-node # Charl Nov 26
 submodules:
