@@ -13,7 +13,7 @@ branches:  # list of branches to merge into final branch
   # - pkv/ci-1014-delivery-types-page # Pawan Oct 21
   # - pkv/ci-1008-automate-monthly-kpis # Pawan Oct 27
   # - ay/ccct-3013-pay-rate-history # Ajeet Nov 3
-  - ze/CI-1049-bill-to-admin+main # Hemant Nov 24, temp: main conflict in invoice_export.py
+  # - ze/CI-1049-bill-to-admin+main # Hemant Nov 24, temp: main conflict in invoice_export.py
   # - ze/CI-952-audit-review-modal # Zandre Nov 10
   - ay/ccct-3014-date-rules # Ajeet Nov 13
   - ze/CI-1049-bill-to-admin # Zandre Nov 13
