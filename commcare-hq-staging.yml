@@ -21,6 +21,5 @@ branches:
     - ay/payments-trigger-buttons-demo # Ajeet Aug 20
     - gh/two-factor/infinite-redirects  # @gherceg Nov 13
     - riese/document_templates_qa # Martin Nov 19
-    - ejp/public-webforms-backup-delivery  # Evan Nov 20
     - riese/copy_csrf_token # Martin Dec 1
 submodules: {}
