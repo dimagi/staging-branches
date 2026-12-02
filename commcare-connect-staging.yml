@@ -9,9 +9,6 @@ branches:  # list of branches to merge into final branch
   - ctsims/url_presigning # Clayton Jul 29
   # - sk/jira-integration # Simon Oct 7
   # - ze/CCCT-2707-map-js-bundle # Zandre Oct 13
-  # - pkv/ci-1014-internal-features-page-manage-org-fields # Pawan Oct 19
-  # - pkv/ci-1014-delivery-types-page # Pawan Oct 21
-  # - pkv/ci-1008-automate-monthly-kpis # Pawan Oct 27
   # - ay/ccct-3013-pay-rate-history # Ajeet Nov 3
   # - ze/CI-1049-bill-to-admin+main # Hemant Nov 24, temp: main conflict in invoice_export.py
   # - ze/CI-952-audit-review-modal # Zandre Nov 10
@@ -21,6 +18,6 @@ branches:  # list of branches to merge into final branch
   - cs/CCCT-3079-hq-select-errors # Charl Nov 30
   - mk/claude/2944-llo-directory-solicitations+bill-to-admin # MK Dec 1, temp: AGENTS.md conflict with ze/CI-1049-bill-to-admin
   - mk/claude/2944-llo-directory-solicitations # MK Dec 1
-  - fix/staging-duplicate-leaf-node # Charl Nov 26
+  # - fix/staging-duplicate-leaf-node # Charl Nov 26
   - pkv/ccct-3097-create-edit-learn-less-opportunities # Pawan Dec 2
 submodules:
