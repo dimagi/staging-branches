@@ -19,7 +19,7 @@ branches:  # list of branches to merge into final branch
   - cs/CCCT-3079-hq-select-errors # Charl Nov 30
   - mk/claude/2944-llo-directory-solicitations+bill-to-admin # MK Dec 1, temp: AGENTS.md conflict with ze/CI-1049-bill-to-admin
   - mk/claude/2944-llo-directory-solicitations # MK Dec 1
-  # - fix/staging-duplicate-leaf-node # Charl Nov 26
   - pkv/ccct-3097-create-edit-learn-less-opportunities # Pawan Dec 2
   - cs/optional-visit-limits # Charl Dec 3
+  - fix/staging-duplicate-leaf-node # Charl Dec 3
 submodules:
