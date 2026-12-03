@@ -22,4 +22,5 @@ branches:
     - gh/two-factor/infinite-redirects  # @gherceg Nov 13
     - riese/document_templates_qa # Martin Nov 19
     - riese/copy_csrf_token # Martin Dec 1
+    - ejp/download-data-files-copy  # Evan Dec 3
 submodules: {}
