@@ -21,4 +21,5 @@ branches:  # list of branches to merge into final branch
   - mk/claude/2944-llo-directory-solicitations # MK Dec 1
   # - fix/staging-duplicate-leaf-node # Charl Nov 26
   - pkv/ccct-3097-create-edit-learn-less-opportunities # Pawan Dec 2
+  - cs/optional-visit-limits # Charl Dec 3
 submodules:
