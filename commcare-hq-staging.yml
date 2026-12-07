@@ -23,4 +23,5 @@ branches:
     - riese/document_templates_qa # Martin Nov 19
     - riese/copy_csrf_token # Martin Dec 1
     - ejp/download-data-files-copy  # Evan Dec 3
+    - ze/CCCT-3132-user-sync-history # Zandre Dec 7
 submodules: {}
