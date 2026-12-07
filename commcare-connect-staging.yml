@@ -9,8 +9,6 @@ branches:  # list of branches to merge into final branch
   - ctsims/url_presigning # Clayton Jul 29
   # - sk/jira-integration # Simon Oct 7
   # - ze/CCCT-2707-map-js-bundle # Zandre Oct 13
-  # - ze/CI-1049-bill-to-admin+main # Hemant Nov 24, temp: main conflict in invoice_export.py
-  # - ze/CI-952-audit-review-modal # Zandre Nov 10
   - revert-1809-revert-1799-mk/claude/ci/815-fetch-latest-app-version # MK Nov 19
   - mk/claude/2944-llo-directory-solicitations # MK Dec 1
   - pkv/ccct-3097-create-edit-learn-less-opportunities # Pawan Dec 2
