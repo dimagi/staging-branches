@@ -19,7 +19,6 @@ branches:
     - dmr/audit-non-monthly-invoicing  # @dannyroberts Jul 30
     - dmr/offboarding-list-accounting-admins  # @dannyroberts Aug 13
     - ay/payments-trigger-buttons-demo # Ajeet Aug 20
-    - gh/two-factor/infinite-redirects  # @gherceg Nov 13
     - riese/document_templates_qa # Martin Nov 19
     - riese/copy_csrf_token # Martin Dec 1
     - ze/CCCT-3132-user-sync-history # Zandre Dec 7
