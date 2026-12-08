@@ -16,5 +16,5 @@ branches:  # list of branches to merge into final branch
   - ze/CCCT-2958-shared-reassignment-checks # Zandre Dec 3
   - ay/ccct-3015-read-pay-rates # Ajeet Dec 4
   - cs/org_selector # Chris 8 Dec
-  - cs/ci-1070-import-reject-reason # Charl Dec 8
+  #- cs/ci-1070-import-reject-reason # Charl Dec 8
 submodules:
