@@ -11,6 +11,7 @@ branches:  # list of branches to merge into final branch
   # - ze/CCCT-2707-map-js-bundle # Zandre Oct 13
   - revert-1809-revert-1799-mk/claude/ci/815-fetch-latest-app-version # MK Nov 19
   #- mk/claude/2944-llo-directory-solicitations # MK Dec 1
+  - pkv/ccct-3097-create-edit-learn-less-opportunities+cs/ci-1070-import-reject-reason # Charl Dec 8
   - pkv/ccct-3097-create-edit-learn-less-opportunities # Pawan Dec 2
   - cs/optional-visit-limits # Charl Dec 3
   - ze/CCCT-2958-shared-reassignment-checks # Zandre Dec 3
