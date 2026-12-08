@@ -15,4 +15,5 @@ branches:  # list of branches to merge into final branch
   - cs/optional-visit-limits # Charl Dec 3
   - ze/CCCT-2958-shared-reassignment-checks # Zandre Dec 3
   - ay/ccct-3015-read-pay-rates # Ajeet Dec 4
+  - cs/org_selector # Chris 8 Dec
 submodules:
