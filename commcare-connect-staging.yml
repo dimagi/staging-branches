@@ -19,4 +19,5 @@ branches:  # list of branches to merge into final branch
   - cs/org_selector # Chris 8 Dec
   - cs/ci-1070-import-reject-reason # Charl Dec 8
   - fix/autostaging-migration-leaf-nodes # Charl Dec 8
+  - deploy-migrate-once # Chris Dec 10
 submodules:
