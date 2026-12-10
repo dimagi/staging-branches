@@ -18,5 +18,5 @@ branches:  # list of branches to merge into final branch
   - cs/org_selector # Chris 8 Dec
   - deploy-migrate-once+cs/ci-1070-import-reject-reason # Charl Dec 10
   - cs/ci-1070-import-reject-reason # Charl Dec 8
-  - deploy-migrate-once # Chris Dec 10
+  - revert-1910-cs/revert-1901-visit-date-index # Chris Dec 10
 submodules:
