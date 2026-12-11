@@ -12,4 +12,5 @@ branches:  # list of branches to merge into final branch
   - deploy-migrate-once+cs/ci-1070-import-reject-reason # Charl Dec 10
   - cs/ci-1070-import-reject-reason # Charl Dec 8
   - pkv/ccct-3152-qa-bug-learn-toggle # Pawan Dec 10
+  - cs/ci-960-claim-requires-learning # Charl Dec 11
 submodules:
