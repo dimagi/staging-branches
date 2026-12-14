@@ -12,4 +12,5 @@ branches:  # list of branches to merge into final branch
   - pkv/ccct-3152-qa-bug-learn-toggle # Pawan Dec 10
   - cs/ci-960-claim-requires-learning # Charl Dec 11
   - cs/test_branch  # @SmittieC Dec 14
+  - cs/CI-1085-send-message-api # Charl Dec 14
 submodules:
