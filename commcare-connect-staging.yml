@@ -11,5 +11,4 @@ branches:  # list of branches to merge into final branch
   - mk/claude/2944-llo-directory-solicitations # MK Dec 1
   - pkv/ccct-3152-qa-bug-learn-toggle # Pawan Dec 10
   - cs/ci-960-claim-requires-learning # Charl Dec 11
-  - cs/test_branch  # @SmittieC Dec 14
 submodules:
