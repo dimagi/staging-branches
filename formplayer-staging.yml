@@ -3,7 +3,7 @@
 trunk: master
 name: autostaging
 branches:
-  - bump-spring-boot-to-3.5.16
+  - bump-spring-boot-to-4.2.0
 submodules:
   libs/commcare:
     trunk: master
