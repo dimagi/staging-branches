@@ -8,7 +8,6 @@ branches:  # list of branches to merge into final branch
   - ctsims/url_presigning # Clayton Jul 29
   # - sk/jira-integration # Simon Oct 7
   # - ze/CCCT-2707-map-js-bundle # Zandre Oct 13
-  - mk/claude/2944-llo-directory-solicitations # MK Dec 1
   - pkv/ccct-3152-qa-bug-learn-toggle # Pawan Dec 10
   - cs/ci-960-claim-requires-learning # Charl Dec 11
 submodules:
