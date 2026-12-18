@@ -2,9 +2,11 @@
 
 trunk: master
 name: autostaging
-branches: []
+branches:
+  - riese/callout_poc # Martin Dec 18
   # - bump-spring-boot-to-4.2.0  # Jackson 3 null-for-primitive request errors
 submodules:
   libs/commcare:
     trunk: master
-    branches: []
+    branches:
+      - riese/intent # Martin Dec 18
