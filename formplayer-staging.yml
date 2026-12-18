@@ -2,8 +2,8 @@
 
 trunk: master
 name: autostaging
-branches:
-  - bump-spring-boot-to-4.2.0
+branches: []
+  # - bump-spring-boot-to-4.2.0  # Jackson 3 null-for-primitive request errors
 submodules:
   libs/commcare:
     trunk: master
