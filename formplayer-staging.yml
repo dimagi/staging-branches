@@ -8,5 +8,4 @@ branches:
 submodules:
   libs/commcare:
     trunk: master
-    branches:
-      - riese/intent # Martin Dec 18
+    branches: []
